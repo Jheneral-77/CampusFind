@@ -1,0 +1,62 @@
+body { background:white }
+.auth { grid-template-columns:repeat(2,minmax(0,1fr)); align-content:stretch; min-height:100vh }
+aside { display:flex; flex-direction:column; justify-content:center; align-items:flex-start; padding:clamp(1.5rem,5vh,4rem) 5vw; background:#0f172a; color:white; gap:clamp(1rem,4vh,3rem) }
+.brand { color:white; text-decoration:none; font-size:1.6rem; letter-spacing:-.018em }
+aside img { width:100%; height:auto; max-width:min(560px,58vh); align-self:center }
+h2,h1 { font-weight:750; letter-spacing:-.045em; line-height:1.12; margin:0 0 .75rem }
+h2 { font-size:clamp(2rem,min(3.6vw,6vh),4rem) }
+em { color:#93c5fd; font-style:normal }
+aside p { color:#cbd5e1; max-width:43ch; margin:0; font-size:1.05rem }
+.panel { margin:auto; width:min(79%,440px); padding:1.5rem 0; overflow-wrap:anywhere }
+h1 { font-size:clamp(1.85rem,min(3vw,5vh),2.55rem) }
+p { margin:0 }
+p,small { color:#52617a }
+.kicker { margin-bottom:.5rem; font-size:.75rem; text-transform:uppercase; letter-spacing:.13em; color:#2563eb; font-weight:750 }
+form { margin-top:1.25rem }
+label { display:block; font-weight:600; font-size:.92rem; margin:.75rem 0 .25rem }
+.control { position:relative }
+.control > svg { position:absolute; top:13px; left:15px; width:24px; height:24px; stroke:var(--secondary); stroke-width:1.6; fill:none; pointer-events:none }
+input { width:100%; height:50px; padding:0 .85rem 0 3.15rem; font:inherit; border:1px solid #cbd5e1; border-radius:12px; background:var(--paper); transition:border-color .15s }
+input[name*=password] { padding-right:3.25rem }
+input:hover { border-color:var(--secondary) }
+input:focus { background:white; border-color:var(--blue) }
+input[aria-invalid=true] { border-color:var(--lost) }
+button,a { font-weight:650; cursor:pointer }
+.control button { position:absolute; right:4px; top:3px; width:44px; height:44px; color:#475569; border:0; border-radius:9px; background:transparent }
+.control button svg { width:21px; height:21px; vertical-align:middle; fill:none; stroke:currentColor; stroke-width:1.8; stroke-linecap:round }
+.control button:hover,.control button:focus-visible { background:#dbeafe; color:#1d4ed8 }
+.control button:active { background:#bfdbfe }
+.control button:focus-visible { outline-offset:-3px }
+input[type=password]::-ms-reveal { display:none }
+input[type=password] + button .slash { display:none }
+.primary { width:100%; min-height:50px; padding:.65rem; font:inherit; font-weight:650; color:white; background:var(--blue); border:0; border-radius:12px; margin-top:1.2rem; box-shadow:0 6px 14px #2563eb29; transition:background .18s }
+.primary:hover { background:#1d4ed8 }
+.primary:active { background:#1e40af; box-shadow:none }
+.primary span { margin-left:.5rem }
+.switch { text-align:center; margin:1.15rem 0 0; font-size:.92rem }
+small:not(:empty) { display:block; margin-top:.4rem }
+.error { color:#b91c1c }
+.notice,.valid { color:#166534 }
+.notice { padding:.7rem; background:#f0fdf4; border-left:3px solid var(--found) }
+@media(max-width:800px) {
+    .auth { display:block }
+    aside { flex-direction:row; align-items:center; justify-content:space-between; padding:.75rem 6%; gap:.3rem }
+    aside div { display:none }
+    aside img { width:28%; max-width:125px }
+    .brand { font-size:1.24rem }
+    .panel { width:min(88%,460px); padding:1.4rem 0 }
+}
+@media(max-height:760px) {
+    .panel { padding:1rem 0 }
+    label { margin-top:.55rem }
+    form,.primary,.switch { margin-top:.9rem }
+    h1 { margin-bottom:.4rem }
+}
+@media(max-width:300px) {
+    .brand { font-size:1rem; white-space:nowrap }
+    aside img { width:23% }
+    .kicker { letter-spacing:.05em }
+}
+@media(prefers-reduced-motion:reduce) {
+    input,.primary { transition:none }
+}

@@ -43,7 +43,7 @@ function startSecureSession(): void
     if (session_status() === PHP_SESSION_ACTIVE) {
         return;
     }
-    $local = in_array($_SERVER['SERVER_NAME'] ?? '', ['localhost', '127.0.0.1'], true)
+    $local = empty($_SERVER['HTTPS']) && in_array($_SERVER['SERVER_NAME'] ?? '', ['localhost', '127.0.0.1'], true)
         && PHP_SAPI === 'cli-server';
     if (!session_start([
         'use_strict_mode' => 1, 'use_only_cookies' => 1,
@@ -51,6 +51,18 @@ function startSecureSession(): void
         'cookie_samesite' => 'Lax', 'cookie_path' => '/',
     ])) {
         throw new RuntimeException('Session unavailable');
+    }
+    if (isset($_SESSION['user_id'])) {
+        $timeout = max(1, (int) (getenv('CAMPUSFIND_IDLE_SECONDS') ?: 1800));
+        if (time() - ($_SESSION['active_at'] ?? 0) >= $timeout) {
+            $_SESSION = [];
+            if (!session_regenerate_id(true)) {
+                throw new RuntimeException('Session unavailable');
+            }
+            $_SESSION['notice'] = 'Your session expired. Please sign in again.';
+        } else {
+            $_SESSION['active_at'] = time();
+        }
     }
 }
 

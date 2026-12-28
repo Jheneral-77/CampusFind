@@ -1,4 +1,3 @@
-```php
 <?php
 $pageTitle = 'CampusFind | Lost it? Found it?';
 require __DIR__ . '/../includes/header.php';
@@ -21,7 +20,7 @@ require __DIR__ . '/../includes/header.php';
             </p>
 
             <div class="hero-actions">
-                <a href="/search/" class="home-btn primary-btn">
+                <a href="/items/" class="home-btn primary-btn">
                     Browse Items
                 </a>
 
@@ -63,7 +62,7 @@ require __DIR__ . '/../includes/header.php';
             <p>Search reported items from across the campus.</p>
         </div>
 
-        <form action="/search/" method="GET" class="search-form">
+        <form action="/items/" method="GET" class="search-form">
             <div class="search-field">
                 <label for="keyword">Item name</label>
                 <input
@@ -97,7 +96,7 @@ require __DIR__ . '/../includes/header.php';
                 <span class="eyebrow">EXPLORE CAMPUSFIND</span>
                 <h2>What brings you here?</h2>
             </div>
-            <a href="/search/">View all items →</a>
+            <a href="/items/">View all items →</a>
         </div>
 
         <div class="category-grid">
@@ -109,7 +108,7 @@ require __DIR__ . '/../includes/header.php';
                     Search items reported missing and check whether
                     someone has found your belongings.
                 </p>
-                <a href="/search/?type=lost">Browse lost items →</a>
+                <a href="/items/?type=lost">Browse lost items →</a>
             </article>
 
             <article class="category-card found-card">
@@ -120,7 +119,7 @@ require __DIR__ . '/../includes/header.php';
                     Found an item on campus? Report it so its rightful
                     owner has a chance to recover it.
                 </p>
-                <a href="/search/?type=found">Browse found items →</a>
+                <a href="/items/?type=found">Browse found items →</a>
             </article>
         </div>
     </div>
@@ -183,4 +182,3 @@ require __DIR__ . '/../includes/header.php';
 </section>
 
 <?php require __DIR__ . '/../includes/footer.php'; ?>
-```

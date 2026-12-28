@@ -29,12 +29,21 @@ function e(string $value): string
     return htmlspecialchars($value, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8');
 }
 
+
 function requiredText(mixed $value, int $limit): string
 {
     $text = is_string($value) ? trim($value) : '';
-    if ($text === '' || !preg_match('//u', $text) || strlen($text) > $limit) {
-        throw new InvalidArgumentException('Enter valid text within the byte limit.');
+
+    if (
+        $text === '' ||
+        !preg_match('//u', $text) ||
+        mb_strlen($text, 'UTF-8') > $limit
+    ) {
+        throw new InvalidArgumentException(
+            'Enter valid text within the character limit.'
+        );
     }
+
     return $text;
 }
 

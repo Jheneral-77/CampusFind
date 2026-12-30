@@ -49,3 +49,122 @@ footer { color:var(--secondary); border-top:1px solid var(--line); font-size:.9r
     h1 { font-size:9vw }
     footer .wrap { gap:.2rem }
 }
+
+/* CampusFind browse items page */
+.browse-page {
+    padding-top: 2.5rem;
+    padding-bottom: 3rem;
+}
+
+.browse-page h1 {
+    font-size: clamp(2rem, 4vw, 2.8rem);
+    margin: .4rem 0 .6rem;
+}
+
+.browse-page .filter-card {
+    padding: 1.5rem;
+}
+
+.browse-page .form-control,
+.browse-page .form-select {
+    width: 100%;
+    min-width: 0;
+    min-height: 44px;
+    padding: .55rem .8rem;
+    font-size: .95rem;
+    border-radius: .55rem;
+}
+
+.browse-page .form-label {
+    font-weight: 600;
+    font-size: .9rem;
+    margin-bottom: .4rem;
+}
+
+.browse-page .item-card {
+    border-radius: .85rem;
+    transition: transform .2s ease, box-shadow .2s ease;
+}
+
+.browse-page .item-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px #0f172a12;
+}
+
+.browse-page .item-card .card-body {
+    padding: 1.25rem;
+}
+
+.browse-page .item-card h3 {
+    overflow-wrap: anywhere;
+}
+
+.browse-page .item-card .btn {
+    width: 100%;
+}
+
+@media (max-width: 768px) {
+    .browse-page {
+        padding-top: 1.5rem;
+        padding-bottom: 2rem;
+    }
+
+    .browse-page .filter-card {
+        padding: 1rem;
+    }
+
+    .browse-page .filter-actions {
+        flex-direction: column;
+    }
+
+    .browse-page .filter-actions .btn {
+        width: 100%;
+    }
+}
+
+/* CampusFind item details page */
+.item-details-page {
+    max-width: 950px;
+    padding-top: 2.5rem;
+    padding-bottom: 3rem;
+}
+
+.item-details-card {
+    border-radius: .9rem;
+}
+
+.item-details-card .card-body {
+    padding: 2rem;
+}
+
+.item-details-card h1 {
+    font-size: clamp(1.7rem, 4vw, 2.4rem);
+    margin-bottom: 1.5rem;
+    overflow-wrap: anywhere;
+}
+
+.item-details-card h2 {
+    font-size: 1.1rem;
+    font-weight: 700;
+    margin-bottom: .8rem;
+}
+
+.item-details-card p {
+    line-height: 1.7;
+    overflow-wrap: anywhere;
+}
+
+.item-information p {
+    margin-bottom: .7rem;
+}
+
+@media (max-width: 576px) {
+    .item-details-page {
+        padding-top: 1.5rem;
+        padding-bottom: 2rem;
+    }
+
+    .item-details-card .card-body {
+        padding: 1.2rem;
+    }
+}

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 330">
+<defs>
+ <g id="window" fill="#93c5fd"><path d="M0 0h15v31H0zM29 0h15v31H29zM58 0h15v31H58z"/></g>
+ <path id="star" d="M0-10Q1-1 10 0Q1 1 0 10Q-1 1-10 0Q-1-1 0-10" fill="#fde68a"/>
+</defs>
+<ellipse cx="259" cy="176" rx="213" ry="138" fill="#172e58"/>
+<path d="M31 167C-7 38 418 4 485 127S142 340 59 238" fill="none" stroke="#60a5fa" stroke-dasharray="6 8"/>
+<use href="#star" x="86" y="63"/><use href="#star" x="447" y="98"/><use href="#star" x="369" y="33"/>
+<path fill="#315694" d="M70 126H450V253H70z"/>
+<use href="#window" x="90" y="146"/><use href="#window" x="352" y="146"/>
+<path fill="#4776ba" d="M172 96H348V248H172z"/>
+<path fill="#dbeafe" d="M154 99L260 32L366 99Z"/>
+<path fill="#315694" d="M182 91L260 44L338 91Z"/>
+<circle cx="260" cy="72" r="15" fill="white"/><path d="M260 61v11l7 4" stroke="#0f172a" stroke-width="3" fill="none"/>
+<path stroke="#bfdbfe" stroke-width="15" d="M190 108v124m45-124v124m50-124v124m45-124v124"/>
+<path d="M164 106h192M49 250H471" stroke="#93c5fd" stroke-width="9" stroke-linecap="round"/>
+<ellipse cx="246" cy="290" rx="207" ry="17" fill="#0b1222"/>
+<g transform="rotate(-11 157 218)">
+<rect x="132" y="104" width="52" height="47" rx="21" stroke="#93c5fd" stroke-width="10" fill="none"/>
+<rect x="75" y="125" width="163" height="164" rx="58" fill="#193fa3"/>
+<rect x="69" y="120" width="149" height="168" rx="56" fill="#2563eb" stroke="#60a5fa" stroke-width="4"/>
+<rect x="88" y="203" width="111" height="68" rx="19" fill="#193fa3"/>
+<path stroke="white" stroke-width="4" d="M97 222h92m-13 0v14"/>
+<path fill="#fde68a" d="M143 145l20 20-20 20-20-20z"/>
+</g>
+<g transform="rotate(12 325 244)">
+<rect x="245" y="196" width="156" height="98" rx="13" fill="#f8fafc"/>
+<rect x="305" y="204" width="36" height="6" rx="3" fill="#94a3b8"/>
+<circle cx="284" cy="239" r="15" fill="#2563eb"/><path d="M259 275a25 20 0 0 1 50 0" fill="#2563eb"/>
+<path stroke="#64748b" stroke-width="7" d="M323 237h57m-57 15h40m-40 15h50"/>
+</g>
+<g stroke="#fcd34d" fill="none" stroke-width="9"><circle cx="223" cy="222" r="15"/><path d="M218 237l-13 55m3-14 16 4m-12-18 11 3"/></g>
+<path stroke="#60a5fa" stroke-width="21" stroke-linecap="round" d="M421 188l54 60"/>
+<circle cx="389" cy="154" r="49" fill="#bae6fd" fill-opacity=".42" stroke="white" stroke-width="10"/>
+<path d="M357 151q3-24 28-29" fill="none" stroke="white" stroke-width="6" stroke-linecap="round"/>
+</svg>

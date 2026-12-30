@@ -386,3 +386,129 @@
         align-items: flex-start;
     }
 }
+
+/* CampusFind homepage refinements */
+.home-hero { padding: 56px 0; }
+.hero-grid { gap: 40px; }
+
+.hero-content h1 {
+    font-size: clamp(32px, 4vw, 48px);
+    line-height: 1.15;
+    letter-spacing: -1.2px;
+    margin: 16px 0;
+}
+
+.hero-description {
+    font-size: 16px;
+    line-height: 1.7;
+    margin-bottom: 22px;
+}
+
+.hero-visual { min-height: 310px; }
+
+.visual-circle {
+    width: min(280px, 75vw);
+    height: min(280px, 75vw);
+}
+
+.item-card { padding: 26px 22px; }
+
+.home-search,
+.home-categories,
+.how-it-works { padding: 48px 0; }
+
+.search-heading h2,
+.section-heading h2 {
+    font-size: clamp(23px, 3vw, 29px);
+}
+
+.category-card { padding: 25px; }
+.category-card h3 { font-size: 20px; }
+.home-cta { padding: 42px 0; }
+
+.cta-content h2 {
+    font-size: clamp(23px, 3vw, 29px);
+}
+
+@media (max-width: 992px) {
+    .hero-grid {
+        grid-template-columns: 1fr 0.85fr;
+        gap: 24px;
+    }
+
+    .hero-content h1 {
+        font-size: clamp(30px, 4vw, 40px);
+    }
+
+    .floating-tag {
+        font-size: 11px;
+        padding: 9px 11px;
+    }
+
+    .steps-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 768px) {
+    .home-hero { padding: 38px 0; }
+
+    .hero-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .hero-content h1 {
+        font-size: clamp(30px, 7vw, 38px);
+    }
+
+    .hero-visual { min-height: 270px; }
+
+    .visual-circle {
+        width: 230px;
+        height: 230px;
+    }
+
+    .home-search,
+    .home-categories,
+    .how-it-works { padding: 36px 0; }
+
+    .search-form {
+        padding: 17px;
+        gap: 12px;
+    }
+
+    .search-field input,
+    .search-field select {
+        min-width: 0;
+        font-size: 16px;
+    }
+
+    .category-grid { grid-template-columns: 1fr; }
+    .section-heading { align-items: flex-start; }
+
+    .cta-content {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+
+@media (max-width: 480px) {
+    .home-container { width: 92%; }
+    .hero-content h1 { font-size: 30px; }
+
+    .hero-actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .home-btn { text-align: center; }
+    .hero-visual { min-height: 245px; }
+    .item-card { padding: 22px 18px; }
+
+    .floating-tag {
+        font-size: 10px;
+        padding: 8px;
+    }
+
+    .steps-grid { grid-template-columns: 1fr; }
+    .category-card { padding: 21px; }
+}

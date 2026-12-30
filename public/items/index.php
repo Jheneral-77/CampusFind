@@ -75,7 +75,7 @@ $categories = queryDb(
 require __DIR__ . '/../../includes/header.php';
 ?>
 
-<section class="container py-5">
+<section class="container browse-page">
     <div class="mb-4">
         <p class="text-primary fw-semibold mb-2">CAMPUSFIND</p>
         <h1 class="fw-bold">Browse Items</h1>
@@ -84,7 +84,7 @@ require __DIR__ . '/../../includes/header.php';
         </p>
     </div>
 
-    <form method="GET" action="/items/" class="card card-body shadow-sm mb-4">
+    <form method="GET" action="/items/" class="card card-body shadow-sm mb-4 filter-card">
         <div class="row g-3">
             <div class="col-md-6">
                 <label for="q" class="form-label">Search items</label>
@@ -144,7 +144,7 @@ require __DIR__ . '/../../includes/header.php';
                 </select>
             </div>
 
-            <div class="col-12 d-flex gap-2">
+            <div class="col-12 d-flex gap-2 filter-actions">
                 <button type="submit" class="btn btn-primary">Search Items</button>
                 <a href="/items/" class="btn btn-outline-secondary">Clear Filters</a>
             </div>
@@ -166,7 +166,7 @@ require __DIR__ . '/../../includes/header.php';
         <div class="row g-4">
             <?php foreach ($items as $item): ?>
                 <div class="col-md-6 col-lg-4">
-                    <article class="card h-100 shadow-sm">
+                    <article class="card h-100 shadow-sm item-card">
                         <div class="card-body">
                             <div class="d-flex justify-content-between mb-3">
                                 <span class="badge <?= $item['item_type'] === 'lost' ? 'text-bg-danger' : 'text-bg-success' ?>">
